@@ -1,0 +1,75 @@
+What Are Modifier In Java ?
+
+Modifier is a keyword that you add to those definitions to change their message .The Java has aide variety of modifiers adding in is    such as
+(i)Access modifier ;
+(ii)Non access modifier m;
+To use a modifier ,you include its keyword in the definition of a class ,method or variable. the modifier preeceds the rest of the statement as in the following EXAMPLE
+public class class name{
+     ////*******////
+{
+private boolean my flag;
+static final double weeks=65
+protected static void main (string[]rags)
+// body of method// 
+}
+(i)  JAVA ACCESS MODIFIER =
+                           ="A Java access modifier specifier which classes can access a given  class and its failed construction and methods .it can be specified separately for a class ,its constructor filled and methods. 
+...DIFFERENT ACCESS MODIFIER ARE ;
+(i) private
+(ii) default (package)
+(iii) public
+
+(ii)    NON ACCESS MODIFIERS
+
+Java provides a number of non-access modifiers to achieve many other functionality. The static modifier for creating class methods and variables The final modifier for finalizing the implementations of classes, methods, and variables. The abstract modifier for creating abstract classes and methods. The synchronized and volatile modifiers, which are used for threads
+1.Final 2.Static 3.Transient 4.Synchronized 5.Volatile
+
+Final
+
+Final modifier is used to declare a field as final i.e. it prevents its content from being modified. Final field must be initialized when it is declared.
+
+Static Modifier
+
+Static Modifiers are used to create class variable and class methods which can be accessed without instance of a class. Lets study how it works with variables and member functions.
+
+Transient modifier
+
+When an instance variable is declared as transient, then its value doesn't persist when an object is serialized
+
+Synchronized modifier
+
+When a method is synchronized it can be accessed by only one thread at a time. We will discuss it in detail in Thread.
+
+Volatile modifier
+
+Volatile modifier tells the compiler that the volatile variable can be changed unexpectedly by other parts of your program. Volatile variables are used in case of multi threading program.
+
+**What is Constructor?
+
+Constructor in Java is a special type of method that is used to initialize the object.
+
+Java constructor is invoked at the time of object creation. It constructs the values i.e. provides data for the object that is why it is known as constructor.
+
+Rules for creating Java constructor
+
+There are basically two rules defined for the constructor.
+
+Constructor name must be same as its class name Constructor must have no explicit return type Types of Java constructors
+
+There are two types of constructors:
+
+1.Default constructor (no-rag constructor)
+
+2.Parameterized constructor
+
+.
+    CONSTRUCTOR ?
+
+A constructor is a bit of code that allows you to create object from a class. You call the constructor by using the keyword new, followed by the name of the class, followed by any necessary parameters. For example, if you have a Dog class, you can create new objects of this type by saying new Dog().
+
+RULES FOR CREATING JAVA CONSTRUCTOR
+
+There are basically two rules defined for the constructor.
+
+Constructor name must be same as its class name
+Constructor must have no explicit return type
